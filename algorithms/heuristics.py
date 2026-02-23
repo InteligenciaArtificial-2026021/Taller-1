@@ -67,7 +67,7 @@ def survivorHeuristic(state: Tuple[Tuple, Any], problem: MultiSurvivorProblem):
         return resp
 
     distanciaMinima = float("inf")
-
+ 
     for (x2, y2) in sobrevivientes:
         distancia = abs(x1 - x2) + abs(y1 - y2)
 
