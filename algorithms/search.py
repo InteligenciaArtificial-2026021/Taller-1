@@ -124,11 +124,12 @@ def aStarSearch(problem: SearchProblem, heuristic=nullHeuristic):
     """
     Search the node that has the lowest combined cost and heuristic first.
     """
-    colaP = utils.PriorityQueue()
-    inicio = problem.getStartState()
+    
 
+    colaP = utils.PriorityQueue() #cola vacia que saca el menor valor
+    inicio = problem.getStartState() #pos inicial
 
-    colaP.push((inicio, [], 0), heuristic(inicio, problem))
+    colaP.push((inicio, [], 0), heuristic(inicio, problem)) # (primer valor elemento, segundo valor numero de prioridad) 
 
     mejor_g = {inicio: 0}
 
